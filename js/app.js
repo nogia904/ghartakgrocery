@@ -370,8 +370,8 @@
       variant === 'error'
         ? 'bg-error text-on-error'
         : variant === 'info'
-        ? 'bg-inverse-surface text-inverse-on-surface'
-        : 'bg-secondary text-on-secondary';
+          ? 'bg-inverse-surface text-inverse-on-surface'
+          : 'bg-secondary text-on-secondary';
     toast.className = `${bg} px-4 py-2.5 rounded-xl shadow-xl font-label-md text-label-md flex items-center gap-2 pointer-events-auto transition-all duration-300 translate-y-2 opacity-0`;
     const icon = variant === 'error' ? 'error' : variant === 'info' ? 'info' : 'check_circle';
     toast.innerHTML = `<span class="material-symbols-outlined text-[18px]">${icon}</span><span>${message}</span>`;
@@ -422,11 +422,10 @@
     const current = Store.getLocation();
     const zoneButtons = SERVICEABLE_ZONES.map(
       z => `
-      <button type="button" data-pincode="${z.pincode}" class="zone-pick w-full text-left p-3 rounded-xl border ${
-        z.pincode === current.pincode
+      <button type="button" data-pincode="${z.pincode}" class="zone-pick w-full text-left p-3 rounded-xl border ${z.pincode === current.pincode
           ? 'border-primary bg-primary/5'
           : 'border-surface-container-high hover:bg-surface-container-low'
-      } flex items-center justify-between transition-colors">
+        } flex items-center justify-between transition-colors">
         <div>
           <div class="font-headline-sm text-headline-sm text-on-surface">${z.area}</div>
           <div class="font-body-sm text-body-sm text-on-surface-variant">Pincode ${z.pincode} • ${z.hub}</div>
@@ -486,8 +485,8 @@
     const bodyHtml = items.length
       ? `<div class="divide-y divide-surface-container-high">
           ${items
-            .map(
-              p => `
+        .map(
+          p => `
             <div class="py-3 flex items-center justify-between gap-3">
               <a href="product.html?id=${encodeURIComponent(p.id)}" class="flex items-center gap-3 min-w-0 flex-1">
                 <img src="${p.img}" alt="${p.shortTitle}" class="w-14 h-14 rounded-xl object-contain bg-surface-container-low p-1 shrink-0" />
@@ -504,8 +503,8 @@
               </div>
             </div>
           `
-            )
-            .join('')}
+        )
+        .join('')}
         </div>`
       : `<div class="text-center py-8">
           <span class="material-symbols-outlined text-[48px] text-outline">favorite_border</span>
@@ -587,7 +586,7 @@
 
     const modal = openModal({
       title: 'WhatsApp Quick Order Concierge',
-      subtitle: 'Send your grocery list directly to +91 98765 43210 • Cash or UPI on Delivery',
+      subtitle: 'Send your grocery list directly to +91 7688927161 • Cash or UPI on Delivery',
       bodyHtml: `
         <div class="bg-[#25D366]/10 rounded-xl p-3 font-body-sm text-body-sm text-on-surface">
           Type your items in Hindi or English below, or send your current basket directly to our ${loc.area} store manager.
@@ -633,7 +632,7 @@
       'bulk-orders': {
         title: 'Bulk &amp; Society Orders',
         subtitle: 'Special wholesale rates for weddings, hostels, and RWAs in Jaipur &amp; NCR',
-        html: `<p class="font-body-md text-body-md text-on-surface-variant">Ordering 25+ kg of Atta, Rice, Oil, or Dairy? Contact our B2B desk on WhatsApp <strong>+91 98765 43210</strong> for flat 8–15% society &amp; bulk discounts with scheduled morning delivery.</p>`
+        html: `<p class="font-body-md text-body-md text-on-surface-variant">Ordering 25+ kg of Atta, Rice, Oil, or Dairy? Contact our B2B desk on WhatsApp <strong>+91 7688927161</strong> for flat 8–15% society &amp; bulk discounts with scheduled morning delivery.</p>`
       },
       'refund-policy': {
         title: '2-Hour Freshness &amp; Return Policy',
@@ -690,9 +689,9 @@
           <div class="font-headline-sm text-headline-sm text-on-surface mb-2">Recent Orders (${orders.length})</div>
           <div class="space-y-2">
             ${orders
-              .slice(0, 3)
-              .map(
-                o => `
+          .slice(0, 3)
+          .map(
+            o => `
               <div class="p-3 bg-surface-container-low rounded-xl flex items-center justify-between">
                 <div>
                   <div class="font-label-md text-label-md text-on-surface">#${o.id} • ${o.status}</div>
@@ -700,8 +699,8 @@
                 </div>
                 <span class="font-price-md text-price-md text-primary">₹${o.total}</span>
               </div>`
-              )
-              .join('')}
+          )
+          .join('')}
           </div>
         </div>
       `
