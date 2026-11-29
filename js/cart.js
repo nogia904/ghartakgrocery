@@ -68,8 +68,8 @@
               item.id.includes('milk') || item.id.includes('dahi') || item.id.includes('curd')
                 ? `<span class="absolute top-1 right-1 bg-surface-container-highest text-primary font-badge-caps text-badge-caps px-1 py-0.5 rounded">Cold</span>`
                 : savings > 0
-                ? `<span class="absolute top-1 left-1 bg-tertiary-fixed text-on-tertiary-fixed font-badge-caps text-badge-caps px-1 py-0.5 rounded">Save ₹${savings}</span>`
-                : '';
+                  ? `<span class="absolute top-1 left-1 bg-tertiary-fixed text-on-tertiary-fixed font-badge-caps text-badge-caps px-1 py-0.5 rounded">Save ₹${savings}</span>`
+                  : '';
 
             return `
               <div class="p-space-md sm:p-space-lg flex flex-col sm:flex-row gap-space-md sm:items-center justify-between transition-colors hover:bg-surface-container-low/40" data-cart-id="${item.id}" data-variant="${item.variantLabel || ''}">
@@ -242,7 +242,7 @@
       if (waLink) {
         const itemLines = summary.lineItems.map(i => `• ${i.qty}× ${i.title} (${i.pack}) = ₹${i.lineTotal}`).join('\n');
         const msg = `Hi GharTak, please confirm my order (${summary.totalUnits} items, To Pay: ₹${summary.grandTotal}) for ${loc.area} (${loc.pincode}):\n${itemLines}`;
-        waLink.href = `https://wa.me/919876543210?text=${encodeURIComponent(msg)}`;
+        waLink.href = `https://wa.me/917688927161?text=${encodeURIComponent(msg)}`;
       }
 
       const onlinePayBtn = rightCol.querySelector('button.w-full.bg-primary');

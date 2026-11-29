@@ -606,7 +606,7 @@
     const sendBtn = modal.querySelector('#wa-send-btn');
     const updateHref = () => {
       const text = `Namaste GharTak! Please deliver to ${loc.area} (${loc.pincode}):\n\n${textarea.value}`;
-      sendBtn.href = `https://wa.me/919876543210?text=${encodeURIComponent(text)}`;
+      sendBtn.href = `https://wa.me/917688927161?text=${encodeURIComponent(text)}`;
     };
     updateHref();
     textarea.addEventListener('input', updateHref);

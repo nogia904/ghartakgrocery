@@ -76,7 +76,7 @@
     if (waBtn) {
       const loc = window.GharTakStore.getLocation();
       const msg = `Hi GharTak, I want to order ${currentQty}× ${activeProduct.title} (${activeVariant.pack}, ₹${activeVariant.price}) to ${loc.area} (${loc.pincode}).`;
-      waBtn.href = `https://wa.me/919876543210?text=${encodeURIComponent(msg)}`;
+      waBtn.href = `https://wa.me/917688927161?text=${encodeURIComponent(msg)}`;
     }
   }
 
