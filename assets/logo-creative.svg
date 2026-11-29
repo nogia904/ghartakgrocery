@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 96" width="380" height="96" fill="none">
+  <defs>
+    <linearGradient id="gtGreenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22c55e" />
+      <stop offset="100%" stop-color="#15803d" />
+    </linearGradient>
+    <linearGradient id="gtAccentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <linearGradient id="gtSunGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="100%" stop-color="#facc15" />
+    </linearGradient>
+    <filter id="gtGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#168a45" flood-opacity="0.18" />
+    </filter>
+  </defs>
+
+  <!-- Creative Brand Icon Mark: Ghar (Home roof/door) + Fresh Grocery Bag + Sprouting Leaf + Express Speed Ring -->
+  <g transform="translate(10, 6)" filter="url(#gtGlow)">
+    <!-- Ambient Circle Backing -->
+    <rect x="0" y="0" width="84" height="84" rx="22" fill="#ecfdf5" />
+    
+    <!-- Outer Home / Roof A-line Silhouette -->
+    <path d="M 42 12 L 68 33 C 70 34.5 70 37.5 68 39 L 66 40.5 C 64 42 61 41.5 59.5 39.5 L 42 25 L 24.5 39.5 C 23 41.5 20 42 18 40.5 L 16 39 C 14 37.5 14 34.5 16 33 Z" fill="url(#gtAccentGrad)" />
+    
+    <!-- Grocery Bag with Smooth Curvature and Cutout Doorway to symbolize 'Ghar' (Home delivery) -->
+    <path d="M 23 35 L 61 35 C 65 35 68 38 68 42 L 66 68 C 66 73 62 76 57 76 L 27 76 C 22 76 18 73 18 68 L 16 42 C 16 38 19 35 23 35 Z" fill="url(#gtGreenGrad)" />
+    
+    <!-- Shopping Bag Handle nested inside Home Apex -->
+    <path d="M 33 35 V 26 C 33 21 37 17 42 17 C 47 17 51 21 51 26 V 35" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" fill="none" />
+    
+    <!-- Open Doorway in Bag = Ghar / Welcome to Home -->
+    <path d="M 36 76 V 56 C 36 53 38.5 50.5 42 50.5 C 45.5 50.5 48 53 48 56 V 76" fill="#ecfdf5" />
+    
+    <!-- Fresh Organic Sprout / Leaf springing out playfully from top -->
+    <path d="M 48 18 C 58 12 68 19 64 28 C 56 31 47 25 48 18 Z" fill="#4ade80" />
+    <path d="M 50 24 Q 57 19 61 17" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" fill="none" />
+
+    <!-- Express Flash Star / Sparkle of Speed -->
+    <circle cx="28" cy="46" r="3" fill="url(#gtSunGrad)" />
+    <circle cx="56" cy="46" r="3" fill="url(#gtSunGrad)" />
+    <!-- Happy Smile curve -->
+    <path d="M 35 56 Q 42 62 49 56" stroke="#ffffff" stroke-width="3" stroke-linecap="round" fill="none" />
+  </g>
+
+  <!-- Typography Brand Lockup -->
+  <!-- Main Name: GharTak -->
+  <text x="108" y="52" font-family="'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif" font-size="36" font-weight="900" letter-spacing="-0.8">
+    <tspan fill="#0f172a">Ghar</tspan><tspan fill="#168a45">Tak</tspan>
+  </text>
+
+  <!-- Creative Express Grocery Badge + Tagline -->
+  <rect x="108" y="60" width="76" height="20" rx="6" fill="#168a45" />
+  <text x="117" y="74" font-family="'Outfit', system-ui, sans-serif" font-size="11" font-weight="800" fill="#ffffff" letter-spacing="1.5">GROCERY</text>
+  
+  <!-- Fast delivery indicator pill -->
+  <rect x="190" y="60" width="10" height="20" rx="5" fill="#fef08a" />
+  <path d="M 194 65 L 196 69 L 194 71 L 197 71 L 195 75 L 197 70 L 195 70 Z" fill="#d97706" />
+  <text x="206" y="74" font-family="'Outfit', system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#475569">15-30 Min Delivery</text>
+</svg>

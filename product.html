@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Aashirvaad Shudh Chakki Atta - GharTak Grocery</title>
+  <link rel="icon" href="./assets/logo-official.svg" type="image/svg+xml">
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta content="web_standard" name="shell-type">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Outfit:wght@600;700;800&amp;display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet">
+  <style>
+    @layer base {
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        overscroll-behavior: none;
+      }
+
+      main>:first-child {
+        margin-top: 0 !important;
+      }
+
+      main>:last-child {
+        margin-bottom: 0 !important;
+      }
+    }
+
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script
+    id="tailwind-config">tailwind.config = { "darkMode": "class", "theme": { "extend": { "colors": { "on-primary-fixed": "#00210b", "secondary-container": "#a7f3bf", "inverse-surface": "#2a322a", "on-tertiary-fixed": "#241a00", "tertiary-fixed-dim": "#ebc23e", "on-surface": "#161d16", "primary-fixed-dim": "#73dc8d", "on-error-container": "#93000a", "surface-dim": "#d4ddd0", "tertiary-fixed": "#ffe087", "tertiary-container": "#cda721", "on-secondary-container": "#277148", "on-tertiary-container": "#4e3d00", "outline-variant": "#becabc", "surface-container-high": "#e2ebde", "on-primary-fixed-variant": "#005225", "on-background": "#161d16", "surface-container-highest": "#dce5d9", "inverse-primary": "#73dc8d", "secondary-fixed-dim": "#8cd7a5", "secondary": "#1f6b43", "on-surface-variant": "#3e4a3f", "error": "#ba1a1a", "on-primary": "#ffffff", "on-tertiary": "#ffffff", "primary-fixed": "#8ff9a7", "surface-variant": "#dce5d9", "background": "#f3fcef", "surface-container-lowest": "#ffffff", "on-error": "#ffffff", "primary": "#006b32", "secondary-fixed": "#a7f3bf", "outline": "#6e7a6e", "on-secondary-fixed": "#00210f", "surface-container-low": "#edf6e9", "on-secondary-fixed-variant": "#00522e", "tertiary": "#735c00", "error-container": "#ffdad6", "surface-container": "#e8f0e4", "on-tertiary-fixed-variant": "#574500", "inverse-on-surface": "#eaf3e7", "surface-bright": "#f3fcef", "primary-container": "#0e8642", "surface": "#f3fcef", "on-secondary": "#ffffff", "surface-tint": "#006d33", "on-primary-container": "#f7fff3" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "margin-mobile": "1rem", "gutter-mobile": "0.75rem", "space-md": "1rem", "space-xl": "2.5rem", "space-xs": "0.25rem", "gutter": "1rem", "margin": "2rem", "space-lg": "1.5rem", "space-sm": "0.5rem" }, "fontFamily": { "display-lg": ["Outfit"], "price-lg": ["Outfit"], "headline-lg-mobile": ["Outfit"], "price-strikethrough": ["Inter"], "headline-md": ["Outfit"], "body-md": ["Inter"], "headline-lg": ["Outfit"], "display-lg-mobile": ["Outfit"], "price-md": ["Outfit"], "body-lg": ["Inter"], "label-sm": ["Inter"], "headline-sm": ["Outfit"], "label-md": ["Inter"], "badge-caps": ["Outfit"], "body-sm": ["Inter"] }, "fontSize": { "display-lg": ["40px", { "lineHeight": "48px", "fontWeight": "700" }], "price-lg": ["20px", { "lineHeight": "24px", "fontWeight": "700" }], "headline-lg-mobile": ["22px", { "lineHeight": "28px", "fontWeight": "700" }], "price-strikethrough": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "headline-md": ["20px", { "lineHeight": "26px", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-lg": ["28px", { "lineHeight": "36px", "fontWeight": "700" }], "display-lg-mobile": ["32px", { "lineHeight": "38px", "fontWeight": "700" }], "price-md": ["16px", { "lineHeight": "20px", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "600" }], "headline-sm": ["16px", { "lineHeight": "22px", "fontWeight": "600" }], "label-md": ["13px", { "lineHeight": "18px", "fontWeight": "600" }], "badge-caps": ["10px", { "lineHeight": "12px", "letterSpacing": "0.05em", "fontWeight": "800" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }] } } } };</script>
+  <style data-savepage-fontface="">
+    @font-face {
+      font-family: snapdom-mi-filled;
+      src: url(https://fonts.gstatic.com/s/materialicons/v48/flUhRq6tzZclQEJ-Vdg-IuiaDsNcIhQ8tQ.woff2);
+      font-weight: 400;
+      font-style: normal;
+    }
+  </style>
+</head>
+
+<body
+  class="bg-surface font-body-md text-on-surface antialiased selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+  <header class="fixed top-0 left-0 w-full z-50 bg-surface/95 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
+    <div
+      class="bg-primary text-on-primary py-space-xs px-margin-mobile lg:px-margin text-center font-label-sm text-label-sm">
+      <div class="max-w-[1280px] mx-auto flex flex-wrap items-center justify-between gap-space-xs"><span
+          class="flex items-center gap-space-xs">⚡ Superfast 15-30 Min Delivery in Jaipur &amp; NCR</span><span
+          class="hidden md:inline-flex items-center gap-space-xs font-body-sm text-body-sm">📞 Order helpline /
+          WhatsApp: +91 98765 43210</span><span
+          class="hidden sm:inline-block font-label-sm text-label-sm bg-primary-container px-space-sm py-0.5 rounded-full text-on-primary-container">Free
+          delivery over ₹499</span></div>
+    </div>
+    <div
+      class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin py-space-sm flex items-center justify-between gap-space-md">
+      <div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-sm shrink-0" data-path="home"
+          href="#"><img src="./assets/logo-official.svg" alt="GharTak Grocery" class="h-10 w-auto object-contain"></a>
+        <div
+          class="hidden xl:flex items-center gap-space-xs bg-surface-container-low px-space-sm py-space-xs rounded-xl cursor-pointer hover:bg-surface-container transition-colors">
+          <span class="material-symbols-outlined text-primary text-[20px]">location_on</span>
+          <div class="flex flex-col text-left"><span
+              class="font-label-sm text-label-sm text-on-surface-variant leading-none">Deliver to</span><span
+              class="font-label-md text-label-md text-on-surface flex items-center gap-space-xs leading-tight">Vaishali
+              Nagar, Jaipur (302021)<span
+                class="material-symbols-outlined text-[16px] text-outline">keyboard_arrow_down</span></span></div>
+        </div>
+      </div>
+      <div class="flex-1 max-w-2xl hidden md:flex items-center relative">
+        <div
+          class="w-full flex items-center bg-surface-container-lowest rounded-full px-space-md py-space-xs shadow-[0_2px_6px_-1px_rgba(7,92,53,0.04)] focus-within:ring-2 focus-within:ring-primary">
+          <span class="material-symbols-outlined text-outline mr-space-sm text-[20px]">search</span><input
+            class="w-full bg-transparent font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none"
+            placeholder="Search for atta, dal, fresh vegetables, milk, snacks..." type="text"><span
+            class="hidden lg:inline-block font-label-sm text-label-sm text-on-surface-variant bg-surface-container px-space-sm py-0.5 rounded-full mr-space-sm shrink-0">All
+            Jaipur</span><span
+            class="material-symbols-outlined text-outline cursor-pointer hover:text-primary text-[20px]">mic</span>
+        </div>
+      </div>
+      <div class="flex items-center gap-space-md"><button
+          class="hidden lg:flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface"
+          type="button"><span class="material-symbols-outlined text-[18px]">translate</span><span>EN /
+            हिन्दी</span></button><a class="relative p-space-xs text-on-surface-variant hover:text-on-surface"
+          data-path="wishlist" href="#"><span class="material-symbols-outlined text-[24px]">favorite</span><span
+            class="absolute -top-1 -right-1 bg-error text-on-error font-badge-caps text-badge-caps w-4 h-4 rounded-full flex items-center justify-center">2</span></a>
+        <div class="flex items-center gap-space-xs cursor-pointer"><img alt="Profile"
+            class="w-8 h-8 rounded-full object-cover"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6uullZpKC71P_mfMxgVZPM33P9aaOFq7WAFt7IqLzVIcSw7wiURq29764_DkaNrVIkExzS7qEarN8Uy_6bP8XgFYSdS0eBLRYhN5Um62jqXkS2FKdIv1Yf2DbCQceltKUMTmQZ_30pLoPm7vgWzFAg3AZOmHje1IOAOlI2z4Gy_mhyoGLTsMwLG4LNXjIELONPjtxDtMXW2WcgvGK_FNb5SSFGmKKE9-OO_ghQ0A">
+          <div class="hidden xl:flex flex-col text-left"><span
+              class="font-label-sm text-label-sm text-on-surface-variant leading-none">Welcome</span><span
+              class="font-label-md text-label-md text-on-surface leading-tight">Hi, Rahul</span></div>
+        </div><a
+          class="flex items-center gap-space-sm bg-primary text-on-primary px-space-md py-space-xs rounded-full shadow-[0_2px_6px_-1px_rgba(7,92,53,0.04)] hover:bg-primary-container transition-colors"
+          data-path="shopping-cart" href="#"><span
+            class="material-symbols-outlined text-[20px]">shopping_cart</span><span
+            class="font-label-md text-label-md hidden sm:inline">3 items • ₹385</span></a>
+      </div>
+    </div>
+    <div class="bg-surface-container-low hidden md:block">
+      <div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+        <nav class="flex items-center gap-space-md overflow-x-auto py-space-xs"
+          data-active-classes="bg-primary-container text-on-primary-container font-headline-sm"><a
+            class="shrink-0 font-label-md text-label-md text-on-surface-variant hover:text-on-surface px-space-sm py-space-xs rounded-lg transition-colors flex items-center gap-space-xs"
+            data-path="category-directory" href="#"><span class="material-symbols-outlined text-[18px]">menu</span>All
+            Categories</a><a
+            class="shrink-0 font-label-md text-label-md text-on-surface-variant hover:text-on-surface px-space-sm py-space-xs rounded-lg transition-colors"
+            data-path="fruits-and-vegetables" href="#">Fruits &amp; Vegetables</a><a aria-current="page"
+            class="shrink-0 px-space-sm py-space-xs rounded-lg transition-colors bg-primary-container text-on-primary-container font-headline-sm"
+            data-path="atta-rice-and-dal" href="#">Atta, Rice &amp; Dal</a><a
+            class="shrink-0 font-label-md text-label-md text-on-surface-variant hover:text-on-surface px-space-sm py-space-xs rounded-lg transition-colors"
+            data-path="dairy-and-breakfast" href="#">Dairy &amp; Breakfast</a><a
+            class="shrink-0 font-label-md text-label-md text-on-surface-variant hover:text-on-surface px-space-sm py-space-xs rounded-lg transition-colors"
+            data-path="deals-and-offers" href="#">Deals &amp; Offers</a><a
+            class="shrink-0 font-label-md text-label-md text-on-surface-variant hover:text-on-surface px-space-sm py-space-xs rounded-lg transition-colors"
+            data-path="best-sellers" href="#">Best Sellers</a><a
+            class="shrink-0 font-label-md text-label-md text-on-surface-variant hover:text-on-surface px-space-sm py-space-xs rounded-lg transition-colors"
+            data-path="whatsapp-quick-order" href="#">WhatsApp Quick Order</a><a
+            class="shrink-0 font-label-md text-label-md text-on-surface-variant hover:text-on-surface px-space-sm py-space-xs rounded-lg transition-colors"
+            data-path="track-order" href="#">Track Order</a></nav>
+      </div>
+    </div>
+  </header>
+  <main class="w-full lg:pt-36 pt-10 bg-surface min-h-[calc(100vh-280px)]">
+    <div class="flex flex-col w-full">
+      <!-- Master Container -->
+      <div class="max-w-[1280px] w-full mx-auto px-margin-mobile lg:px-margin py-space-md flex flex-col gap-space-xl">
+        <!-- Top Meta: Breadcrumb & Share Links -->
+        <nav class="flex flex-wrap items-center gap-space-xs font-label-md text-label-md text-on-surface-variant">
+          <a class="hover:text-primary transition-colors flex items-center gap-1" data-path="home" href="#">
+            <span class="material-symbols-outlined text-[16px]">home</span>Home
+          </a>
+          <span class="material-symbols-outlined text-[14px] text-outline">chevron_right</span>
+          <a class="hover:text-primary transition-colors" data-path="atta-rice-and-dal" href="#">Atta, Rice &amp;
+            Dal</a>
+          <span class="material-symbols-outlined text-[14px] text-outline">chevron_right</span>
+          <a class="hover:text-primary transition-colors" data-path="flours" href="#">Atta &amp; Flours</a>
+          <span class="material-symbols-outlined text-[14px] text-outline">chevron_right</span>
+          <span class="text-on-surface font-headline-sm truncate max-w-xs md:max-w-md">Aashirvaad Shudh Chakki
+            Atta</span>
+        </nav>
+        <!-- Two-Column Master Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+          <!-- LEFT COLUMN: Product Gallery & Trust Markers (lg:col-span-6 xl:col-span-5) -->
+          <div class="lg:col-span-6 xl:col-span-5 flex flex-col gap-space-md lg:sticky lg:top-40">
+            <!-- Main Media Frame -->
+            <div
+              class="relative w-full aspect-square bg-surface-container-lowest rounded-xl shadow-md overflow-hidden flex items-center justify-center p-space-md group">
+              <!-- Floating Badges Layer -->
+              <div class="absolute top-space-sm left-space-sm z-10 flex flex-col gap-space-xs items-start">
+                <span
+                  class="bg-tertiary-fixed text-on-tertiary-fixed font-badge-caps text-badge-caps uppercase tracking-wider px-space-sm py-1 rounded-full shadow-sm flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[14px]">local_offer</span> 10% OFF
+                </span>
+                <span
+                  class="bg-secondary-container text-on-secondary-container font-label-sm text-label-sm px-space-sm py-0.5 rounded-full flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[13px] text-primary"
+                    style="font-variation-settings: 'FILL' 1;">eco</span> 100% Whole Wheat
+                </span>
+              </div>
+              <div class="absolute top-space-sm right-space-sm z-10 flex items-center gap-space-xs">
+                <!-- Vegetarian Emblem (India Food Standard) -->
+                <div class="w-6 h-6 rounded bg-surface-container-lowest shadow-sm flex items-center justify-center p-1"
+                  title="100% Vegetarian">
+                  <div class="w-4 h-4 border-2 border-primary rounded-sm flex items-center justify-center">
+                    <div class="w-2 h-2 rounded-full bg-primary"></div>
+                  </div>
+                </div>
+                <!-- Wishlist Button -->
+                <button
+                  class="w-9 h-9 rounded-full bg-surface-container-lowest text-on-surface-variant hover:text-error hover:bg-error-container/40 transition-all flex items-center justify-center shadow-sm">
+                  <span class="material-symbols-outlined text-[20px]">favorite</span>
+                </button>
+              </div>
+              <!-- Product Hero Image with Zoom Prompt -->
+              <img alt="Aashirvaad Shudh Chakki Atta 5kg Front Packaging"
+                class="w-full h-full object-contain max-h-[420px] transition-transform duration-300 group-hover:scale-105"
+                data-alt="Aashirvaad Shudh Chakki Atta 5kg pack on a minimal clean light surface, crisp commercial studio product shot, authentic Indian grocery packaging with golden wheat farm illustration, clean studio lighting, natural grain texture, sharp focus"
+                id="mainPreviewImg"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjxBtBzYViBWVKuPEoB4CLzo_vZhQmFrJjMA-n_02ALzhTBZ6-92mFwU95KinA4cquTvLlHXQVqZ0zh_O2Lg62Tmk3u6LbPkGRZaM6UqFfLL1YGMd7mSet7vLIVTVQsGDg80uVCi_nfOAW4onQVD8C527-3WQIX7NP5vAF0fFJSqSR17ts1cS-5svxN8NehIdpjiiG-W_5P0mAl3X9mjTdu5-xynwTh6YVC3vlrdg">
+              <!-- Floating Inspection Zoom Hint -->
+              <div
+                class="absolute bottom-space-sm right-space-sm bg-surface/90 backdrop-blur-sm px-space-sm py-1 rounded-full shadow-sm flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant pointer-events-none">
+                <span class="material-symbols-outlined text-[15px]">zoom_in</span> Roll over to zoom
+              </div>
+            </div>
+            <!-- Thumbnails Gallery Row -->
+            <div class="flex items-center gap-space-sm overflow-x-auto pb-space-xs" id="galleryThumbnails">
+              <button
+                class="relative shrink-0 w-20 h-20 rounded-lg p-1.5 bg-surface-container-lowest shadow-sm transition-all focus:outline-none ring-2 ring-primary"
+                onclick="selectThumbnail(this, 'pack')">
+                <img alt="Pack View" class="w-full h-full object-contain"
+                  data-alt="Front view of Aashirvaad Shudh Chakki 5kg Atta packet packaging with golden seal"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9z3Bd5mKrPA9F8lADTFJ4dAqLwBHO9W11BNCyBT8Tc2JQxTC6IFqKBPf3SvyCMMdpY_yAZAcaSFMjqQz6au8HTWo2UzzLUSCFyD5qvCQpR-LzWjp-9nmnJh146-bsxyNeTD29Ys8VVn9ncTwO3DuXD_5ChqCKXhcxt_87VpUNbhHiLpYodCazl3NsR0APvdIQ8XoZl3qa4_SZNTxaiTeKI5uEmA5VkyYxa68MAuY">
+              </button>
+              <button
+                class="relative shrink-0 w-20 h-20 rounded-lg p-1.5 bg-surface-container-lowest shadow-sm transition-all focus:outline-none hover:bg-surface-container-low"
+                onclick="selectThumbnail(this, 'nutrition')">
+                <img alt="Nutritional Facts" class="w-full h-full object-contain"
+                  data-alt="Close up of nutrition information facts label and FSSAI seal on back of Indian wheat flour bag"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1lD1Me9jiErXcdD43vYiWLGx5R6tms6cvo_8sujg-1a70qBh6PkiR2-W2Pnmy7ujwDLvJk9_KX3hA9HnMMJSoO_WJSmvScdtuF4_ajALBSqy3EC48o2U67PPB5Xckr-kTqNaRysV6rN8EuKZivnUd7rd8WWF6j4g-TeD0_RpVFimYknj1FLyx_v8U6ri_8W12rvLnLEPsum4uahjCsZ7JVowruJ6XsWaOYGSlAYI">
+              </button>
+              <button
+                class="relative shrink-0 w-20 h-20 rounded-lg p-1.5 bg-surface-container-lowest shadow-sm transition-all focus:outline-none hover:bg-surface-container-low"
+                onclick="selectThumbnail(this, 'grains')">
+                <img alt="Purity &amp; Grains" class="w-full h-full object-cover rounded"
+                  data-alt="A wooden scoop filled with golden whole grain MP Sharbati wheat berries on burlap background"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpxdHfipCVakMk_y-OdByH_BjodA7NxWmrTBxN84emGC3Rjpnxn_upwzCtNzs8bewu2OYqkbFFL-Ez29p5UmncOwpDg_4NPI0cVIXZdIqWzbq3IGuj7VQ8ZoZh-7hzbXpDWp2boiCMZ8xqh2FnrVWoTxhoZgKdEcKE3h6rH-VOCjRPJfhIGw33xJTTustSIfzqTGJCk77bb9hBolqha1u2znc0l4hFYQvjHlkv9GA">
+              </button>
+              <button
+                class="relative shrink-0 w-20 h-20 rounded-lg p-1.5 bg-surface-container-lowest shadow-sm transition-all focus:outline-none hover:bg-surface-container-low"
+                onclick="selectThumbnail(this, 'rotis')">
+                <img alt="Soft Rotis Result" class="w-full h-full object-cover rounded"
+                  data-alt="Stack of golden puffed hot soft Indian phulka rotis on a brass plate with melted desi ghee"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlIkR5sLz3MXHSruQzLautdYJeipRgbt0oehIgcGi8K2XZKw4s8PBtHfBlxcR44rjvX8zzYXNV0BKBS1CMwC00j2fqY0LO-Yl8Pmh6B_0x5mkUDKvTwCa41uuu5WC5zCDN0NCDxWwVeCq2Z278fL2OAwwd5lKRz4MPoJHx9i3ctyA8vpobMVxM6CiqhvyeoaNpPUA148k8whI-GebqzD1CepwCDHHsgLRmLf0bS8Y">
+              </button>
+            </div>
+            <!-- Hyperlocal Freshness Guarantee Micro-Bar -->
+            <div class="bg-surface-container-low rounded-xl p-space-md flex items-center justify-between gap-space-sm">
+              <div class="flex items-center gap-space-sm">
+                <div
+                  class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px]">verified</span>
+                </div>
+                <div class="flex flex-col">
+                  <span class="font-label-md text-label-md text-on-surface">100% Sampoorna Atta Guarantee</span>
+                  <span class="font-body-sm text-body-sm text-on-surface-variant">Untouched by hands • 0% Maida • Pure
+                    Chakkied</span>
+                </div>
+              </div>
+              <span class="font-headline-sm text-headline-sm text-primary">Jaipur Fresh</span>
+            </div>
+          </div>
+          <!-- RIGHT COLUMN: Purchase Panel & Detailed Specs (lg:col-span-6 xl:col-span-7) -->
+          <div class="lg:col-span-6 xl:col-span-7 flex flex-col gap-space-lg">
+            <!-- Brand & Title Block -->
+            <div class="flex flex-col gap-space-xs">
+              <div class="flex flex-wrap items-center justify-between gap-space-xs">
+                <div class="flex items-center gap-space-xs font-label-md text-label-md text-primary font-bold">
+                  <span>Brand: Aashirvaad (ITC Ltd)</span>
+                  <span class="text-outline">•</span>
+                  <span class="text-on-surface-variant font-body-sm text-body-sm font-normal">SKU: GTG-ATT-001</span>
+                </div>
+                <span
+                  class="font-label-sm text-label-sm bg-primary-fixed text-on-primary-fixed px-2.5 py-0.5 rounded-full flex items-center gap-1 font-semibold">
+                  <span class="material-symbols-outlined text-[14px]">bolt</span> Jaipur 15-Min Ready
+                </span>
+              </div>
+              <h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight leading-tight">
+                Aashirvaad Shudh Chakki Whole Wheat Atta
+              </h1>
+              <!-- Ratings & Reviews Summary Row -->
+              <div class="flex flex-wrap items-center gap-space-sm mt-1">
+                <div
+                  class="flex items-center gap-1 bg-primary text-on-primary px-2 py-0.5 rounded font-label-md text-label-md">
+                  <span>4.8</span>
+                  <span class="material-symbols-outlined text-[14px]"
+                    style="font-variation-settings: 'FILL' 1;">star</span>
+                </div>
+                <span class="font-body-sm text-body-sm text-on-surface-variant">
+                  1,428 Ratings &amp; 312 Verified Reviews
+                </span>
+                <span class="text-outline">•</span>
+                <span class="font-label-sm text-label-sm text-secondary flex items-center gap-0.5">
+                  <span class="material-symbols-outlined text-[14px]">local_shipping</span> 8.4k+ ordered this week
+                </span>
+              </div>
+            </div>
+            <!-- Pricing Card -->
+            <div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col gap-space-xs">
+              <div class="flex items-baseline gap-space-sm flex-wrap">
+                <span class="font-display-lg text-display-lg text-on-surface" id="currentPriceDisplay">₹280</span>
+                <span class="font-price-strikethrough text-price-strikethrough line-through text-outline"
+                  id="mrpDisplay">MRP ₹310</span>
+                <span
+                  class="font-label-md text-label-md bg-tertiary-fixed text-on-tertiary-fixed px-2 py-0.5 rounded font-bold"
+                  id="discountChip">
+                  Save ₹30 (10% OFF)
+                </span>
+              </div>
+              <div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+                <span>Price breakdown: <strong class="text-on-surface font-label-md text-label-md"
+                    id="unitRateDisplay">₹56.00 / 1 kg</strong></span>
+                <span class="text-outline">Inclusive of all local &amp; GST taxes</span>
+              </div>
+            </div>
+            <!-- Weight / Pack Variant Selector -->
+            <div class="flex flex-col gap-space-sm">
+              <div class="flex items-center justify-between">
+                <label class="font-headline-sm text-headline-sm text-on-surface">Select Pack Size:</label>
+                <span class="font-body-sm text-body-sm text-primary font-medium" id="selectedVariantText">Selected: 5 kg
+                  Family Bag</span>
+              </div>
+              <div class="grid grid-cols-3 gap-space-sm" id="variantSelector">
+                <!-- 1kg -->
+                <button
+                  class="variant-btn p-space-sm rounded-xl text-left transition-all bg-surface-container-lowest shadow-sm hover:bg-surface-container-high focus:outline-none flex flex-col gap-1"
+                  onclick="updateVariant(1, 62, 68, '₹62.00 / 1 kg', this)" type="button">
+                  <span class="font-headline-sm text-headline-sm text-on-surface">1 kg</span>
+                  <span class="font-price-md text-price-md text-primary">₹62</span>
+                  <span class="font-price-strikethrough text-price-strikethrough text-outline line-through">MRP
+                    ₹68</span>
+                </button>
+                <!-- 5kg Active -->
+                <button
+                  class="variant-btn p-space-sm rounded-xl text-left transition-all bg-primary-container text-on-primary-container shadow-md focus:outline-none flex flex-col gap-1 relative overflow-hidden"
+                  onclick="updateVariant(5, 280, 310, '₹56.00 / 1 kg', this)" type="button">
+                  <span
+                    class="absolute top-0 right-0 bg-tertiary-fixed text-on-tertiary-fixed font-badge-caps text-badge-caps px-2 py-0.5 rounded-bl font-bold">POPULAR</span>
+                  <span class="font-headline-sm text-headline-sm">5 kg</span>
+                  <span class="font-price-md text-price-md font-bold">₹280</span>
+                  <span class="font-price-strikethrough text-price-strikethrough opacity-80 line-through">MRP
+                    ₹310</span>
+                </button>
+                <!-- 10kg -->
+                <button
+                  class="variant-btn p-space-sm rounded-xl text-left transition-all bg-surface-container-lowest shadow-sm hover:bg-surface-container-high focus:outline-none flex flex-col gap-1 relative overflow-hidden"
+                  onclick="updateVariant(10, 540, 610, '₹54.00 / 1 kg', this)" type="button">
+                  <span
+                    class="absolute top-0 right-0 bg-secondary-fixed text-on-secondary-fixed font-badge-caps text-badge-caps px-2 py-0.5 rounded-bl font-bold">BEST
+                    VALUE</span>
+                  <span class="font-headline-sm text-headline-sm text-on-surface">10 kg</span>
+                  <span class="font-price-md text-price-md text-primary">₹540</span>
+                  <span class="font-price-strikethrough text-price-strikethrough text-outline line-through">MRP
+                    ₹610</span>
+                </button>
+              </div>
+            </div>
+            <!-- Stock Status & Quantity Stepper Block -->
+            <div
+              class="flex flex-wrap items-center justify-between gap-space-md bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+              <div class="flex items-center gap-space-xs">
+                <span class="material-symbols-outlined text-primary text-[20px]"
+                  style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                <div class="flex flex-col">
+                  <span class="font-label-md text-label-md text-primary">In Stock</span>
+                  <span class="font-body-sm text-body-sm text-on-surface-variant">Ready for instant dispatch from Jaipur
+                    hub</span>
+                </div>
+              </div>
+              <!-- Quantity Stepper -->
+              <div class="flex items-center bg-surface-container-high rounded-full p-1 gap-2">
+                <button
+                  class="w-8 h-8 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface hover:bg-surface-dim transition-all shadow-sm active:scale-95"
+                  onclick="changeQty(-1)" type="button">
+                  <span class="material-symbols-outlined text-[18px]">remove</span>
+                </button>
+                <span class="font-headline-sm text-headline-sm text-on-surface min-w-[28px] text-center"
+                  id="qtyDisplay">1</span>
+                <button
+                  class="w-8 h-8 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface hover:bg-surface-dim transition-all shadow-sm active:scale-95"
+                  onclick="changeQty(1)" type="button">
+                  <span class="material-symbols-outlined text-[18px]">add</span>
+                </button>
+              </div>
+            </div>
+            <!-- Three Dual-Pathway Primary Action CTAs -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm">
+              <!-- Add to Cart (Dark Green) -->
+              <button
+                class="w-full bg-primary hover:bg-primary-container text-on-primary font-headline-sm text-headline-sm py-3.5 px-space-md rounded-xl shadow-md flex items-center justify-center gap-2 transition-all active:scale-[0.98]"
+                type="button">
+                <span class="material-symbols-outlined text-[20px]">shopping_cart</span>
+                <span>Add to Cart</span>
+              </button>
+              <!-- WhatsApp Quick Order (#25D366 Style) -->
+              <a class="w-full bg-[#25D366] hover:bg-[#20ba59] text-white font-headline-sm text-headline-sm py-3.5 px-space-md rounded-xl shadow-md flex flex-col items-center justify-center leading-tight transition-all active:scale-[0.98]"
+                href="https://wa.me/919876543210?text=Hi%20GharTak,%20I%20want%20to%20order%20Aashirvaad%20Shudh%20Chakki%20Atta%205kg"
+                rel="noopener noreferrer" target="_blank">
+                <div class="flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[20px]">chat</span>
+                  <span>WhatsApp Order</span>
+                </div>
+                <span class="font-body-sm text-[11px] opacity-90">Pay Cash / UPI on Delivery</span>
+              </a>
+              <!-- Buy Now (Saffron / Warm Tertiary) -->
+              <button
+                class="w-full bg-tertiary-fixed text-on-tertiary-fixed hover:bg-tertiary-fixed-dim font-headline-sm text-headline-sm py-3.5 px-space-md rounded-xl shadow-md flex items-center justify-center gap-2 transition-all active:scale-[0.98]"
+                type="button">
+                <span class="material-symbols-outlined text-[20px]">bolt</span>
+                <span>Buy Now</span>
+              </button>
+            </div>
+            <!-- Hyperlocal Pincode Delivery Availability Checker -->
+            <div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-space-sm shadow-sm">
+              <div class="flex items-center justify-between">
+                <span class="font-label-md text-label-md text-on-surface flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-primary text-[18px]">location_on</span>
+                  Check Delivery Time &amp; Serviceability:
+                </span>
+                <span class="font-body-sm text-body-sm text-on-surface-variant">Jaipur &amp; NCR Hubs</span>
+              </div>
+              <div class="flex items-center gap-space-sm">
+                <div class="flex-1 relative">
+                  <input
+                    class="w-full bg-surface-container-lowest text-on-surface px-space-md py-2.5 rounded-lg font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary shadow-sm"
+                    id="pincodeInput" maxlength="6" placeholder="Enter 6-digit Pincode" type="text" value="302021">
+                </div>
+                <button
+                  class="bg-surface-container-highest hover:bg-surface-container-high text-on-surface font-label-md text-label-md px-space-lg py-2.5 rounded-lg shadow-sm transition-colors"
+                  onclick="verifyPincode()" type="button">
+                  Check
+                </button>
+              </div>
+              <!-- Dynamic Result Display -->
+              <div
+                class="flex items-start gap-space-xs text-secondary font-label-md text-label-md bg-secondary-container/40 p-2 rounded-lg"
+                id="pincodeResult">
+                <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">electric_bolt</span>
+                <span class="leading-snug">
+                  ⚡ Available for <strong>15–30 Min Express Delivery</strong> to Vaishali Nagar, Jaipur! Free delivery
+                  applied.
+                </span>
+              </div>
+            </div>
+            <!-- Product Highlights Bullet Points -->
+            <div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col gap-space-sm">
+              <h3 class="font-headline-sm text-headline-sm text-on-surface">Key Quality Highlights</h3>
+              <ul class="grid grid-cols-1 md:grid-cols-2 gap-space-sm">
+                <li class="flex items-start gap-2">
+                  <span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">check_circle</span>
+                  <span class="font-body-md text-body-md text-on-surface-variant">Made from 100% pure MP Sharbati whole
+                    wheat grains</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">check_circle</span>
+                  <span class="font-body-md text-body-md text-on-surface-variant">Traditional stone-chakki process lock
+                    in fiber &amp; aroma</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">check_circle</span>
+                  <span class="font-body-md text-body-md text-on-surface-variant">High water absorption for rotis that
+                    stay soft up to 8 hrs</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">check_circle</span>
+                  <span class="font-body-md text-body-md text-on-surface-variant">Zero bleached maida, 0% artificial
+                    preservatives</span>
+                </li>
+              </ul>
+            </div>
+            <!-- Specifications Tabbed Accordion -->
+            <div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col">
+              <!-- Tab Headers -->
+              <div class="flex items-center bg-surface-container-low">
+                <button
+                  class="spec-tab flex-1 py-3 text-center font-label-md text-label-md text-primary border-b-2 border-primary bg-surface-container-lowest"
+                  onclick="switchSpecTab(1, this)" type="button">
+                  Key Specifications
+                </button>
+                <button
+                  class="spec-tab flex-1 py-3 text-center font-label-md text-label-md text-on-surface-variant hover:text-on-surface"
+                  onclick="switchSpecTab(2, this)" type="button">
+                  Nutritional Facts (Per 100g)
+                </button>
+                <button
+                  class="spec-tab flex-1 py-3 text-center font-label-md text-label-md text-on-surface-variant hover:text-on-surface"
+                  onclick="switchSpecTab(3, this)" type="button">
+                  Storage &amp; Brand Story
+                </button>
+              </div>
+              <!-- Tab Content Panels -->
+              <div class="p-space-md">
+                <!-- Panel 1: Key Info -->
+                <div class="flex flex-col gap-space-xs" id="specPanel1">
+                  <div class="grid grid-cols-2 py-1.5 font-body-md text-body-md">
+                    <span class="text-on-surface-variant">Shelf Life:</span>
+                    <span class="font-medium text-on-surface">3 Months from Packaging Date</span>
+                  </div>
+                  <div
+                    class="grid grid-cols-2 py-1.5 font-body-md text-body-md bg-surface-container-low/50 px-2 rounded">
+                    <span class="text-on-surface-variant">FSSAI Central Lic No:</span>
+                    <span class="font-medium text-on-surface font-mono">10012031000085</span>
+                  </div>
+                  <div class="grid grid-cols-2 py-1.5 font-body-md text-body-md">
+                    <span class="text-on-surface-variant">Country of Origin:</span>
+                    <span class="font-medium text-on-surface">India (Madhya Pradesh Sourced)</span>
+                  </div>
+                  <div
+                    class="grid grid-cols-2 py-1.5 font-body-md text-body-md bg-surface-container-low/50 px-2 rounded">
+                    <span class="text-on-surface-variant">Food Preference:</span>
+                    <span class="font-medium text-secondary">100% Vegetarian (Shuddh Shakahari)</span>
+                  </div>
+                </div>
+                <!-- Panel 2: Nutrition -->
+                <div class="hidden flex flex-col gap-space-xs" id="specPanel2">
+                  <div class="grid grid-cols-2 py-1.5 font-body-md text-body-md">
+                    <span class="text-on-surface-variant">Energy:</span>
+                    <span class="font-medium text-on-surface">366 kcal</span>
+                  </div>
+                  <div
+                    class="grid grid-cols-2 py-1.5 font-body-md text-body-md bg-surface-container-low/50 px-2 rounded">
+                    <span class="text-on-surface-variant">Protein:</span>
+                    <span class="font-medium text-on-surface">11.2 g</span>
+                  </div>
+                  <div class="grid grid-cols-2 py-1.5 font-body-md text-body-md">
+                    <span class="text-on-surface-variant">Dietary Fiber:</span>
+                    <span class="font-medium text-on-surface">11.5 g (High Natural Fiber)</span>
+                  </div>
+                  <div
+                    class="grid grid-cols-2 py-1.5 font-body-md text-body-md bg-surface-container-low/50 px-2 rounded">
+                    <span class="text-on-surface-variant">Carbohydrates:</span>
+                    <span class="font-medium text-on-surface">76.8 g (of which Sugar 5.4g)</span>
+                  </div>
+                  <div class="grid grid-cols-2 py-1.5 font-body-md text-body-md">
+                    <span class="text-on-surface-variant">Total Fat:</span>
+                    <span class="font-medium text-on-surface">1.7 g (0g Trans Fat)</span>
+                  </div>
+                </div>
+                <!-- Panel 3: Storage -->
+                <div class="hidden flex flex-col gap-space-sm font-body-md text-body-md text-on-surface-variant"
+                  id="specPanel3">
+                  <p>Store in a cool, dry, and hygienic place inside an airtight container once opened. Keep away from
+                    direct sunlight and damp environments to preserve natural stone-ground aroma.</p>
+                  <div
+                    class="bg-surface-container-low p-space-sm rounded-lg text-on-surface font-label-md text-label-md">
+                    Aashirvaad wheat grains are sourced directly from registered MP farmers, cleaned thrice, and ground
+                    gently using chakki stone plates.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Frequently Bought Together / Value Combo Module -->
+        <section class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+          <div class="flex items-center justify-between">
+            <div class="flex flex-col">
+              <span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Kitchen
+                Essentials Bundle</span>
+              <h2 class="font-headline-md text-headline-md text-on-surface">Frequently Bought Together</h2>
+            </div>
+            <span
+              class="font-badge-caps text-badge-caps bg-secondary-fixed text-on-secondary-fixed px-2.5 py-1 rounded-full uppercase">Combo
+              Savings</span>
+          </div>
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md items-center">
+            <!-- Products Trio -->
+            <div class="lg:col-span-8 flex flex-col sm:flex-row items-center gap-space-md">
+              <!-- Item 1: Atta -->
+              <div class="flex-1 w-full flex items-center gap-space-sm bg-surface-container-low p-space-sm rounded-xl">
+                <img alt="Atta" class="w-16 h-16 object-contain rounded bg-surface-container-lowest p-1"
+                  data-alt="Aashirvaad Chakki Atta 5kg packaging thumbnail"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9bUXRlO2dtjn53MKZ1SluPnPrGwJ9c8HtJin9YALLxk9W5zeS5CZv8Djn90DPPKhPQMiYdT88fdKWS5swDeFipJV-q8L7dPPH7xpSh5e2oynsCTY2OktdXZIA7Z7EcCobJkujlMVqs22P51iLnK9Y4PHEMk9WCOqQWJYB3-uF_6Z9ZknPO95SP3cdmGkvpZ5qeeVEQ_XISZoIRLivMFzU_cqxg0cPosngndaijfs">
+                <div class="flex flex-col">
+                  <span class="font-headline-sm text-headline-sm text-on-surface line-clamp-1">Aashirvaad Atta
+                    5kg</span>
+                  <span class="font-price-md text-price-md text-primary">₹280</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-outline text-[24px] font-bold">tv_displays</span>
+              <!-- Item 2: Tata Salt -->
+              <div class="flex-1 w-full flex items-center gap-space-sm bg-surface-container-low p-space-sm rounded-xl">
+                <img alt="Tata Salt" class="w-16 h-16 object-contain rounded bg-surface-container-lowest p-1"
+                  data-alt="Tata Salt 1kg vacuum evaporated iodized salt packet"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmNp9DewOmdFHn8t6ftoX-_wtGCRUR-76U07oAKX7esDaLgwNeSOZGtfh6vbgqL_CEb8bt-DjLxyZzf3YP26iSUaDt6VU4p-fDCOoOHiza_aZGvXIJLgHEFNiWoPVUvFu2vozmd_jQgRjry_TgFKRsDozLpjtxZSYha-Ves2Jf87_WT0TcBKjfHRbcsqLcGU8kJZ57-vSLdd9qhGfvWZ0-QSqCHsL8FWs8DSQWvVw">
+                <div class="flex flex-col">
+                  <span class="font-headline-sm text-headline-sm text-on-surface line-clamp-1">Tata Salt 1 kg</span>
+                  <span class="font-price-md text-price-md text-primary">₹28</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-outline text-[24px] font-bold">tv_displays</span>
+              <!-- Item 3: Fortune Oil -->
+              <div class="flex-1 w-full flex items-center gap-space-sm bg-surface-container-low p-space-sm rounded-xl">
+                <img alt="Sunflower Oil" class="w-16 h-16 object-contain rounded bg-surface-container-lowest p-1"
+                  data-alt="Fortune Sunlite Refined Sunflower Cooking Oil 1 Litre pouch pack"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuA29y1-_cYZ2c9grJ7GgntvJvCyGR0-rQsNCufjxnXOMWyG0VCH3iMEjKt25prHxwScNN4Kcgb85ilAiKxFrxTxsIvrr_72RFAE1ONNNYO804Zl1t52nCYUv9uCxwPQkeOOqThkBRq0YOa48Ve4RgU_CpGJWLxS93uYCGwgPh6k7qlHtdRR1kz-b_N4XXLmhPiEzUrAvnENpj_GqrnM8Kb3JAY_MhQKNtuwzXeOdHU">
+                <div class="flex flex-col">
+                  <span class="font-headline-sm text-headline-sm text-on-surface line-clamp-1">Fortune Oil 1 L</span>
+                  <span class="font-price-md text-price-md text-primary">₹137</span>
+                </div>
+              </div>
+            </div>
+            <!-- Combo Total and Trigger CTA -->
+            <div
+              class="lg:col-span-4 bg-surface-container-high p-space-md rounded-xl flex flex-col justify-between gap-space-sm">
+              <div class="flex flex-col">
+                <span class="font-body-sm text-body-sm text-on-surface-variant">Combined Price (3 items):</span>
+                <div class="flex items-baseline gap-space-sm">
+                  <span class="font-headline-lg text-headline-lg text-primary">₹445</span>
+                  <span class="font-price-strikethrough text-price-strikethrough text-outline line-through">₹495</span>
+                  <span class="font-label-sm text-label-sm text-secondary font-bold">Save ₹50</span>
+                </div>
+              </div>
+              <button
+                class="w-full bg-primary hover:bg-primary-container text-on-primary font-headline-sm text-headline-sm py-2.5 rounded-lg shadow-md flex items-center justify-center gap-2 transition-all active:scale-[0.98]"
+                type="button">
+                <span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+                <span>Add All 3 to Cart</span>
+              </button>
+            </div>
+          </div>
+        </section>
+        <!-- Customer Reviews & Ratings Section -->
+        <section class="flex flex-col gap-space-lg">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-space-sm">
+            <div>
+              <span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Real
+                Feedback</span>
+              <h2 class="font-headline-lg text-headline-lg text-on-surface">Verified Customer Reviews</h2>
+            </div>
+            <button
+              class="bg-surface-container-lowest hover:bg-surface-container-high text-on-surface font-label-md text-label-md px-space-md py-2 rounded-lg shadow-sm self-start sm:self-auto flex items-center gap-1.5"
+              type="button">
+              <span class="material-symbols-outlined text-[18px]">rate_review</span> Write a Review
+            </button>
+          </div>
+          <!-- Rating Breakdown Bento -->
+          <div
+            class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+            <!-- Score Column -->
+            <div
+              class="lg:col-span-4 flex flex-col items-center justify-center text-center p-space-md bg-surface-container-low rounded-xl">
+              <span class="font-display-lg text-display-lg text-on-surface">4.8</span>
+              <div class="flex items-center text-tertiary-container my-1">
+                <span class="material-symbols-outlined text-[22px]"
+                  style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-[22px]"
+                  style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-[22px]"
+                  style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-[22px]"
+                  style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-[22px]"
+                  style="font-variation-settings: 'FILL' 1;">star_half</span>
+              </div>
+              <span class="font-body-md text-body-md text-on-surface-variant font-medium">Based on 1,428 Verified
+                Ratings</span>
+              <span class="font-body-sm text-body-sm text-secondary mt-1 flex items-center gap-1">
+                <span class="material-symbols-outlined text-[15px]">verified_user</span> 96% recommend this product
+              </span>
+            </div>
+            <!-- Rating Progress Bars Column -->
+            <div class="lg:col-span-8 flex flex-col justify-center gap-space-xs">
+              <!-- 5 Stars -->
+              <div class="flex items-center gap-space-sm font-label-sm text-label-sm">
+                <span class="w-12 text-on-surface-variant shrink-0">5 Stars</span>
+                <div class="flex-1 bg-surface-container-high h-2.5 rounded-full overflow-hidden">
+                  <div class="bg-primary h-full rounded-full" style="width: 82%;"></div>
+                </div>
+                <span class="w-10 text-right text-on-surface-variant shrink-0">82%</span>
+              </div>
+              <!-- 4 Stars -->
+              <div class="flex items-center gap-space-sm font-label-sm text-label-sm">
+                <span class="w-12 text-on-surface-variant shrink-0">4 Stars</span>
+                <div class="flex-1 bg-surface-container-high h-2.5 rounded-full overflow-hidden">
+                  <div class="bg-primary h-full rounded-full" style="width: 12%;"></div>
+                </div>
+                <span class="w-10 text-right text-on-surface-variant shrink-0">12%</span>
+              </div>
+              <!-- 3 Stars -->
+              <div class="flex items-center gap-space-sm font-label-sm text-label-sm">
+                <span class="w-12 text-on-surface-variant shrink-0">3 Stars</span>
+                <div class="flex-1 bg-surface-container-high h-2.5 rounded-full overflow-hidden">
+                  <div class="bg-tertiary-fixed-dim h-full rounded-full" style="width: 4%;"></div>
+                </div>
+                <span class="w-10 text-right text-on-surface-variant shrink-0">4%</span>
+              </div>
+              <!-- 2 Stars -->
+              <div class="flex items-center gap-space-sm font-label-sm text-label-sm">
+                <span class="w-12 text-on-surface-variant shrink-0">2 Stars</span>
+                <div class="flex-1 bg-surface-container-high h-2.5 rounded-full overflow-hidden">
+                  <div class="bg-outline h-full rounded-full" style="width: 1%;"></div>
+                </div>
+                <span class="w-10 text-right text-on-surface-variant shrink-0">1%</span>
+              </div>
+              <!-- 1 Star -->
+              <div class="flex items-center gap-space-sm font-label-sm text-label-sm">
+                <span class="w-12 text-on-surface-variant shrink-0">1 Star</span>
+                <div class="flex-1 bg-surface-container-high h-2.5 rounded-full overflow-hidden">
+                  <div class="bg-error h-full rounded-full" style="width: 1%;"></div>
+                </div>
+                <span class="w-10 text-right text-on-surface-variant shrink-0">1%</span>
+              </div>
+            </div>
+          </div>
+          <!-- Verified Review Cards Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+            <!-- Review Card 1 -->
+            <div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col gap-space-sm">
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-space-sm">
+                  <div
+                    class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center font-headline-sm text-headline-sm text-primary">
+                    P
+                  </div>
+                  <div class="flex flex-col">
+                    <span class="font-headline-sm text-headline-sm text-on-surface">Pooja Sharma</span>
+                    <span class="font-body-sm text-body-sm text-outline">Mansarovar, Jaipur • 2 days ago</span>
+                  </div>
+                </div>
+                <span
+                  class="bg-secondary-container text-on-secondary-container font-label-sm text-label-sm px-2 py-0.5 rounded-full flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[12px]">verified</span> Verified Buyer
+                </span>
+              </div>
+              <div class="flex items-center text-tertiary-container">
+                <span class="material-symbols-outlined text-[16px]"
+                  style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]"
+                  style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]"
+                  style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]"
+                  style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]"
+                  style="font-variation-settings: 'FILL' 1;">star</span>
+              </div>
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                The rotis stay unbelievably soft even when packed in the lunch box in the morning till 3 PM. GharTak
+                delivered it in exactly 18 minutes here in Mansarovar! Excellent service and very fresh milling date.
+              </p>
+            </div>
+            <!-- Review Card 2 -->
+            <div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col gap-space-sm">
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-space-sm">
+                  <div
+                    class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center font-headline-sm text-headline-sm text-primary">
+                    V
+                  </div>
+                  <div class="flex flex-col">
+                    <span class="font-headline-sm text-headline-sm text-on-surface">Vikram Rathore</span>
+                    <span class="font-body-sm text-body-sm text-outline">C-Scheme, Jaipur • 5 days ago</span>
+                  </div>
+                </div>
+                <span
+                  class="bg-secondary-container text-on-secondary-container font-label-sm text-label-sm px-2 py-0.5 rounded-full flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[12px]">verified</span> Verified Buyer
+                </span>
+              </div>
+              <div class="flex items-center text-tertiary-container">
+                <span class="material-symbols-outlined text-[16px]"
+                  style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]"
+                  style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]"
+                  style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]"
+                  style="font-variation-settings: 'FILL' 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]"
+                  style="font-variation-settings: 'FILL' 1;">star</span>
+              </div>
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Genuine ITC Aashirvaad packaging with genuine seal. Ordered via WhatsApp quick order button without
+                entering any card details and paid cash upon delivery. Super smooth experience for our daily grocery
+                needs.
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
+      <!-- Inline Interaction Logic -->
+      <script>
+        // State management for Quantity
+        let currentQty = 1;
+        function changeQty(delta) {
+          currentQty = Math.max(1, currentQty + delta);
+          document.getElementById('qtyDisplay').innerText = currentQty;
+        }
+
+        // State management for Variant Selection
+        function updateVariant(weight, price, mrp, rate, el) {
+          document.getElementById('currentPriceDisplay').innerText = '₹' + price;
+          document.getElementById('mrpDisplay').innerText = 'MRP ₹' + mrp;
+          document.getElementById('unitRateDisplay').innerText = rate;
+          document.getElementById('selectedVariantText').innerText = 'Selected: ' + weight + ' kg Pack';
+
+          const savings = mrp - price;
+          const discountPercent = Math.round((savings / mrp) * 100);
+          document.getElementById('discountChip').innerText = 'Save ₹' + savings + ' (' + discountPercent + '% OFF)';
+
+          // Style toggle
+          const buttons = document.querySelectorAll('.variant-btn');
+          buttons.forEach(btn => {
+            btn.classList.remove('bg-primary-container', 'text-on-primary-container');
+            btn.classList.add('bg-surface-container-lowest', 'text-on-surface');
+          });
+          el.classList.remove('bg-surface-container-lowest', 'text-on-surface');
+          el.classList.add('bg-primary-container', 'text-on-primary-container');
+        }
+
+        // Gallery Thumbnail Switcher
+        function selectThumbnail(btn, type) {
+          const thumbs = document.querySelectorAll('#galleryThumbnails button');
+          thumbs.forEach(t => t.classList.remove('ring-2', 'ring-primary'));
+          btn.classList.add('ring-2', 'ring-primary');
+
+          const img = document.getElementById('mainPreviewImg');
+          const thumbImg = btn.querySelector('img');
+          img.setAttribute('data-alt', thumbImg.getAttribute('data-alt'));
+        }
+
+        // Pincode Verification Mock Interaction
+        function verifyPincode() {
+          const val = document.getElementById('pincodeInput').value.trim();
+          const res = document.getElementById('pincodeResult');
+          if (val === '302021' || val.startsWith('302')) {
+            res.innerHTML = '<span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">electric_bolt</span><span class="leading-snug">⚡ Available for <strong>15–30 Min Express Delivery</strong> to Jaipur (' + val + ')! Free delivery unlocked.</span>';
+            res.className = 'flex items-start gap-space-xs text-secondary font-label-md text-label-md bg-secondary-container/40 p-2 rounded-lg';
+          } else if (val.length === 6) {
+            res.innerHTML = '<span class="material-symbols-outlined text-[18px] text-tertiary-container shrink-0 mt-0.5">schedule</span><span class="leading-snug">Standard Next-Morning Delivery available for Pincode ' + val + '.</span>';
+            res.className = 'flex items-start gap-space-xs text-tertiary-container font-label-md text-label-md bg-tertiary-fixed/30 p-2 rounded-lg';
+          } else {
+            res.innerHTML = '<span class="material-symbols-outlined text-[18px] text-error shrink-0 mt-0.5">error</span><span class="leading-snug">Please enter a valid 6-digit Indian Pincode.</span>';
+            res.className = 'flex items-start gap-space-xs text-error font-label-md text-label-md bg-error-container/40 p-2 rounded-lg';
+          }
+        }
+
+        // Specification Tabs
+        function switchSpecTab(index, tabEl) {
+          const tabs = document.querySelectorAll('.spec-tab');
+          tabs.forEach(t => {
+            t.classList.remove('text-primary', 'border-b-2', 'border-primary', 'bg-surface-container-lowest');
+            t.classList.add('text-on-surface-variant');
+          });
+          tabEl.classList.add('text-primary', 'border-b-2', 'border-primary', 'bg-surface-container-lowest');
+          tabEl.classList.remove('text-on-surface-variant');
+
+          document.getElementById('specPanel1').classList.toggle('hidden', index !== 1);
+          document.getElementById('specPanel2').classList.toggle('hidden', index !== 2);
+          document.getElementById('specPanel3').classList.toggle('hidden', index !== 3);
+        }
+      </script>
+    </div>
+  </main>
+  <footer class="w-full bg-surface-container-low text-on-surface-variant pt-space-xl pb-space-lg">
+    <div class="max-w-[1280px] mx-auto px-margin-mobile lg:px-margin">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-lg pb-space-lg">
+        <div class="lg:col-span-2 flex flex-col gap-space-sm">
+          <div class="flex items-center gap-space-sm"><img src="./assets/logo-creative.svg" alt="GharTak Grocery"
+              class="h-10 w-auto object-contain"></div>
+          <p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Your Daily Needs, Delivered to Your
+            Doorstep in 15–30 minutes across Jaipur and NCR.</p>
+          <div class="flex items-center gap-space-sm font-label-md text-label-md text-secondary"><img
+              src="./assets/logo-creative.svg" alt="GharTak Grocery" class="h-8 w-auto object-contain"></div>
+          <div class="font-body-sm text-body-sm text-outline">FSSAI Central License #12224026000189</div>
+        </div>
+        <div class="flex flex-col gap-space-xs">
+          <h4 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Quick Links</h4><a
+            class="font-body-md text-body-md hover:text-primary transition-colors" data-path="category-directory"
+            href="#">All Products</a><a class="font-body-md text-body-md hover:text-primary transition-colors"
+            data-path="deals-and-offers" href="#">Offers &amp; Coupons</a><a
+            class="font-body-md text-body-md hover:text-primary transition-colors" data-path="recipes-and-ideas"
+            href="#">Recipes</a><a class="font-body-md text-body-md hover:text-primary transition-colors"
+            data-path="bulk-orders" href="#">Bulk Orders</a>
+        </div>
+        <div class="flex flex-col gap-space-xs">
+          <h4 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Customer Care</h4><a
+            class="font-body-md text-body-md hover:text-primary transition-colors" data-path="whatsapp-quick-order"
+            href="#">WhatsApp Support: +91 98765 43210</a><a
+            class="font-body-md text-body-md hover:text-primary transition-colors" data-path="refund-policy"
+            href="#">Return &amp; Refund Policy</a><a
+            class="font-body-md text-body-md hover:text-primary transition-colors" data-path="delivery-areas"
+            href="#">Delivery Areas (Jaipur/NCR)</a><a
+            class="font-body-md text-body-md hover:text-primary transition-colors" data-path="faqs" href="#">FAQs &amp;
+            Help Desk</a>
+        </div>
+        <div class="flex flex-col gap-space-xs">
+          <h4 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Legal &amp; Trust</h4><a
+            class="font-body-md text-body-md hover:text-primary transition-colors" data-path="terms-conditions"
+            href="#">Terms &amp; Conditions</a><a class="font-body-md text-body-md hover:text-primary transition-colors"
+            data-path="privacy-policy" href="#">Privacy Policy</a><span
+            class="font-body-sm text-body-sm text-outline mt-space-xs">Accepted Payment Modes</span>
+          <div class="flex flex-wrap gap-space-xs font-label-sm text-label-sm text-on-surface-variant"><span
+              class="bg-surface px-space-xs py-0.5 rounded">UPI (GPay / PhonePe / Paytm)</span><span
+              class="bg-surface px-space-xs py-0.5 rounded">RuPay</span><span
+              class="bg-surface px-space-xs py-0.5 rounded">Visa</span><span
+              class="bg-surface px-space-xs py-0.5 rounded">Mastercard</span><span
+              class="bg-surface px-space-xs py-0.5 rounded">NetBanking</span><span
+              class="bg-surface px-space-xs py-0.5 rounded">Cash / Pay on Delivery</span></div>
+        </div>
+      </div>
+      <div
+        class="pt-space-md flex flex-col sm:flex-row items-center justify-between gap-space-sm font-body-sm text-body-sm text-outline">
+        <p>Copyright © 2025 GharTak Grocery Pvt Ltd. All rights reserved.</p>
+        <p>Jaipur • NCR • Hyperlocal Express Fulfillment</p>
+      </div>
+    </div>
+  </footer>
+
+
+
+  <!-- Sticky Bottom Quick Cart Pill -->
+  <div
+    class="fixed bottom-4 left-1/2 -translate-x-1/2 z-40 w-[92%] max-w-md bg-inverse-surface text-inverse-on-surface rounded-full p-2 pl-4 pr-2 shadow-2xl flex items-center justify-between transition-all duration-300"
+    id="sticky-cart-dock">
+    <div class="flex items-center gap-space-sm min-w-0">
+      <div class="relative w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary">
+        <span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+        <span
+          class="absolute -top-1 -right-1 bg-tertiary text-on-tertiary font-badge-caps text-badge-caps w-4 h-4 rounded-full flex items-center justify-center"
+          id="cart-dock-count">3</span>
+      </div>
+      <div class="flex flex-col truncate">
+        <span class="font-label-md text-label-md leading-tight text-white flex items-center gap-1">
+          <span id="cart-dock-total">₹365</span> • <span class="text-xs text-white/75">4 items</span>
+        </span>
+        <span class="font-body-sm text-body-sm text-white/70 truncate text-xs">Delivering to Vaishali Nagar (15–25
+          mins)</span>
+      </div>
+    </div>
+    <a class="px-space-md py-2 bg-primary text-on-primary rounded-full font-headline-sm text-headline-sm hover:bg-primary-container transition-colors flex items-center gap-1 shrink-0"
+      href="cart.html">
+      <span>View Cart</span>
+      <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+    </a>
+  </div>
+  <script src="./js/catalog.js"></script>
+  <script src="./js/app.js"></script>
+  <script src="./js/product.js"></script>
+</body>
+
+</html>

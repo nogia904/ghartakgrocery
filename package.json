@@ -1,0 +1,11 @@
+{
+  "name": "ghartak-grocery-platform",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "GharTak Grocery Platform built from Google Stitch project (projects/6727907035752783382)",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs"
+  }
+}
